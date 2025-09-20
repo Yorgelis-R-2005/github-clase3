@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<title>
+			CADI F1
+		</title>
+	</head>
+	<body style="background:pink" >
+		<!-- creado por Yor R -->
+		<h1 style="color:#b43feb;background:blue" >clase 1 del curso html</h1>
+		<p style="color:#b43feb" >
+		Mi primera pagina
+		</p>
+		
+		<h3>practicas</h3>
+		<hr>
+		<p>
+		<b>Lorem ipsum</b> dolor sit amet consectetur adipiscing, elit sociis odio leo sapien curae, nam congue posuere pretium dis. Commodo ac ultrices luctus fusce quis lacus laoreet at bibendum scelerisque, consequat non est sollicitudin penatibus praesent cum pretium habitant, sodales accumsan <b>ridiculus</b> ultricies magna nulla sociosqu ad magnis. Dis erat nulla eget dignissim platea montes convallis neque turpis blandit fringilla non imperdiet per, nisl quam pellentesque velit sodales dictum cubilia himenaeos orci euismod dui tempor sociis.</p> 
+		<h3>practicas</b>
+		<hr>
+		<p>
+		<b> <em>Condimentum scelerisque donec platea vivamus dapibus erat convallis sed inceptos habitasse, non tellus mi sociis sollicitudin natoque euismod odio torquent. Neque mollis velit turpis venenatis posuere molestie quisque eu nascetur, erat imperdiet tristique diam nullam urna massa mus nam, libero fames pulvinar accumsan class lectus maecenas egestas. Aptent suspendisse nisl pellentesque rhoncus elementum ante enim semper hendrerit, metus dictumst quisque cubilia nostra scelerisque tortor. Magnis ligula mauris nam lobortis eleifend etiam platea luctus, venenatis molestie integer neque mattis urna nulla congue quisque, praesent ante faucibus potenti placerat pellentesque fermentum.</em> </b>
+		</p>
+	</body>
+</html>
